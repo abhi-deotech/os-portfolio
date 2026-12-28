@@ -7,40 +7,24 @@
   "repos": 5,
   "stars": 0,
   "contributions": {
-    "total": 1752,
+    "total": 1717,
     "commits": 216,
     "pullRequests": 71,
     "issues": 0,
     "reposContributedTo": 7,
     "current": 1,
     "longest": 62,
-    "activeDays": 202
+    "activeDays": 199
   },
   "calendar": {
-    "from": "2025-12-22",
-    "to": "2026-12-21",
+    "from": "2025-12-29",
+    "to": "2026-12-28",
     "thresholds": [
       3,
       6,
       12
     ],
     "active": [
-      [
-        "2025-12-22",
-        3
-      ],
-      [
-        "2025-12-23",
-        23
-      ],
-      [
-        "2025-12-24",
-        7
-      ],
-      [
-        "2025-12-26",
-        3
-      ],
       [
         "2025-12-29",
         13
@@ -832,6 +816,10 @@
       [
         "2026-12-21",
         1
+      ],
+      [
+        "2026-12-28",
+        1
       ]
     ]
   },
@@ -882,6 +870,6 @@
   ],
   "recentEvents": [],
   "source": "graphql",
-  "generatedAt": "2026-12-21T15:32:41.977Z",
+  "generatedAt": "2026-12-28T16:47:55.524Z",
   "stale": false
 }
